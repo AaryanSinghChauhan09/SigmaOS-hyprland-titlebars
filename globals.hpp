@@ -10,9 +10,9 @@
 #include <hyprland/src/config/values/types/ColorValue.hpp>
 #include <hyprland/src/config/values/types/FontWeightValue.hpp>
 
-inline HANDLE OMARCHY_FLOATING_PHANDLE = nullptr;
+inline HANDLE SIGMAOS_FLOATING_PHANDLE = nullptr;
 
-struct SOmarchyFloatingHyprButton {
+struct SSigmaOSFloatingHyprButton {
   std::string cmd = "";
   bool userfg = false;
   CHyprColor fgcol = CHyprColor(0, 0, 0, 0);
@@ -24,11 +24,11 @@ struct SOmarchyFloatingHyprButton {
   std::map<int, SP<Render::ITexture>> iconTex;
 };
 
-class COmarchyFloatingHyprBar;
+class CSigmaOSFloatingHyprBar;
 
-struct SOmarchyFloatingGlobalState {
-  std::vector<SOmarchyFloatingHyprButton> buttons;
-  std::vector<WP<COmarchyFloatingHyprBar>> bars;
+struct SSigmaOSFloatingGlobalState {
+  std::vector<SSigmaOSFloatingHyprButton> buttons;
+  std::vector<WP<CSigmaOSFloatingHyprBar>> bars;
   uint32_t nobarRuleIdx = 0;
   uint32_t barColorRuleIdx = 0;
   uint32_t titleColorRuleIdx = 0;
@@ -47,4 +47,4 @@ struct SOmarchyFloatingGlobalState {
   } config;
 };
 
-inline UP<SOmarchyFloatingGlobalState> g_pOmarchyFloatingGlobalState;
+inline UP<SSigmaOSFloatingGlobalState> g_pSigmaOSFloatingGlobalState;

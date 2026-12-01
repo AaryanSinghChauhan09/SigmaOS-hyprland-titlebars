@@ -105,7 +105,7 @@ namespace {
   }
 }
 
-std::string omarchyAppName(const std::string& windowClass) {
+std::string sigmaosAppName(const std::string& windowClass) {
   if (windowClass.empty())
     return "";
 

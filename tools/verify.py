@@ -1,4 +1,4 @@
-"""Verify omarchy-hyprland-titlebars lifecycle and pointer gestures in an isolated nested Hyprland.
+"""Verify sigmaos-hyprland-titlebars lifecycle and pointer gestures in an isolated nested Hyprland.
 
 The candidate library is only ever loaded into the disposable nested compositor,
 never into the parent session.
@@ -15,7 +15,7 @@ import time
 source = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('library', type=Path, help='built titlebars.so to test')
-parser.add_argument('--artifacts', type=Path, default=Path('/tmp/omarchy-hyprland-titlebars-verification'))
+parser.add_argument('--artifacts', type=Path, default=Path('/tmp/sigmaos-hyprland-titlebars-verification'))
 args = parser.parse_args()
 args.library = args.library.resolve()
 if not args.library.is_file():
@@ -105,7 +105,7 @@ end
     else:
       raise RuntimeError('Isolated compositor did not start')
     time.sleep(.2)
-    terminal = subprocess.Popen(['foot', '--app-id=omarchy-titlebars-isolated-test', '--title=Titlebars — isolated verification', 'sleep', '90'], env=env, stdout=log, stderr=log)
+    terminal = subprocess.Popen(['foot', '--app-id=sigmaos-titlebars-isolated-test', '--title=Titlebars — isolated verification', 'sleep', '90'], env=env, stdout=log, stderr=log)
     for _ in range(60):
       if json.loads(ctl('clients', '-j')):
         break
@@ -113,7 +113,7 @@ end
     else:
       raise RuntimeError('Test client did not map')
 
-    xp = Path('/usr/lib/omarchy-windows-xp/hyprbars.so')
+    xp = Path('/usr/lib/sigmaos-windows-xp/hyprbars.so')
     sequence = [args.library, args.library]
     if xp.exists():
       sequence = [xp, args.library, xp, args.library]
@@ -154,7 +154,7 @@ end
     assert not ctl('configerrors').strip(), ctl('configerrors')
     capture('floating')
 
-    # Omarchy draws the border around the titlebar too. Hyprland measures its
+    # SigmaOS draws the border around the titlebar too. Hyprland measures its
     # resize band from the window's content, which puts the top of that band
     # under the titlebar, so the titlebar has to start a resize from the band
     # above it itself.
@@ -207,7 +207,7 @@ end
     ctl('dispatch', f'hl.dsp.window.fullscreen({{ mode = "maximized", action = "unset", window = "address:{first_address}" }})')
     ctl('dispatch', f'hl.dsp.window.resize({{ x = 500, y = 350, window = "address:{first_address}" }})')
     ctl('dispatch', f'hl.dsp.window.move({{ x = 60, y = 320, window = "address:{first_address}" }})')
-    secondary = subprocess.Popen(['foot', '--app-id=omarchy-titlebars-focus-race', '--title=Second window must stay unchanged', 'sleep', '90'], env=env, stdout=log, stderr=log)
+    secondary = subprocess.Popen(['foot', '--app-id=sigmaos-titlebars-focus-race', '--title=Second window must stay unchanged', 'sleep', '90'], env=env, stdout=log, stderr=log)
     for _ in range(60):
       windows = json.loads(ctl('clients', '-j'))
       if len(windows) == 2:
@@ -235,7 +235,7 @@ end
     # the window would lose its release and the app would see the button held.
     # The client logs its pointer events, so the release it gets is visible.
     pressed = args.artifacts / 'release-client.log'
-    released = subprocess.Popen(['foot', '--app-id=omarchy-titlebars-release', '--title=Release must arrive', 'sleep', '90'], env=dict(env, WAYLAND_DEBUG='client'), stdout=log, stderr=pressed.open('w'))
+    released = subprocess.Popen(['foot', '--app-id=sigmaos-titlebars-release', '--title=Release must arrive', 'sleep', '90'], env=dict(env, WAYLAND_DEBUG='client'), stdout=log, stderr=pressed.open('w'))
     for _ in range(60):
       windows = json.loads(ctl('clients', '-j'))
       if len(windows) == 2:
