@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hyprland-titlebars-maintenance
-description: Maintain SigmaOS-hyprland-titlebars (sigmaos): Maintain SigmaOS-hyprland-titlebars implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-hyprland-titlebars (sigmaos): Maintain SigmaOS-hyprland-titlebars implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-hyprland-titlebars Maintenance & Parity Skill
