@@ -14,7 +14,7 @@ That path is a contract with SigmaOS core. The plugin still registers itself wit
 
 ## Origin and license
 
-This is a fork of Hypr Development's [BSD-licensed hyprbars](https://github.com/hyprwm/hyprland-plugins/tree/main/hyprbars). The source was adapted from the SigmaOS Windows 98 theme's `vendor/hyprbars` fork ([theme project](https://github.com/AaryanSinghChauhan09/SigmaOS-98-theme)), which supplies Hyprland 0.56 Lua API support and safe coexistence with the earlier Windows XP fork. Colors, font, rounding, and actions are supplied by SigmaOS's configuration; no theme styling is embedded in the renderer.
+This is a fork of Hypr Development's [BSD-licensed hyprbars](https://github.com/hyprwm/hyprland-plugins/tree/main/hyprbars). The source was adapted from the SigmaOS Windows 98 theme's `vendor/hyprbars` fork ([theme project](https://github.com/AaryanSinghChauhan09/SigmaOS-themes)), which supplies Hyprland 0.56 Lua API support and safe coexistence with the earlier Windows XP fork. Colors, font, rounding, and actions are supplied by SigmaOS's configuration; no theme styling is embedded in the renderer.
 
 The original hyprbars license is in `LICENSE` (BSD-3-Clause). SigmaOS's changes are under the MIT license in `LICENSE.MIT`. The package installs both under `/usr/share/licenses/sigmaos-hyprland-titlebars/`.
 
