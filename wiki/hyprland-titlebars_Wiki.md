@@ -1,6 +1,6 @@
 # SigmaOS-hyprland-titlebars Component Wiki
 
-SigmaOS SigmaOS-hyprland-titlebars component
+Scaffold stub - Hyprland titlebar/border component (implementation pending)
 
 ## Overview
 
