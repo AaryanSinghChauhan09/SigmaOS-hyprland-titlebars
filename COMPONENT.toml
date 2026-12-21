@@ -1,6 +1,6 @@
 [component]
 name = "hyprland-titlebars"
-description = "SigmaOS-hyprland-titlebars — Desktop component for SigmaOS."
+description = "Scaffold stub - Hyprland titlebar/border component (implementation pending)"
 id = "sigmaos-hyprland-titlebars"
 kind = "component"
 license = "GPL-3.0-or-later"
