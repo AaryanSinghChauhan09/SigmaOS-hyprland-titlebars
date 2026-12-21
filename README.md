@@ -1,7 +1,5 @@
 # SigmaOS hyprland-titlebars
 
-> Forked from AaryanSinghChauhan09/SigmaOS-hyprland-titlebars (MIT). See `SIGMAOS_FORK.md`.
-
 A native Hyprland plugin that gives SigmaOS's floating workspace mode its window titlebars. It draws theme-neutral titlebars on floating windows; dragging one moves the window, and a maximized window dragged by its titlebar comes back to its floating size under the pointer.
 
 SigmaOS core has no build step, so the plugin ships as its own package, `sigmaos-hyprland-titlebars`, which [sigmaos-pkgs](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs) builds from this repository's GitHub releases. SigmaOS loads it from its Lua config only while a workspace floats, from a fixed path:

@@ -1,7 +1,5 @@
 # SigmaOS-hyprland-titlebars
 
-> Forked from AaryanSinghChauhan09/SigmaOS-hyprland-titlebars (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-hyprland-titlebars` is a SigmaOS component repository. It follows the fleet-wide
