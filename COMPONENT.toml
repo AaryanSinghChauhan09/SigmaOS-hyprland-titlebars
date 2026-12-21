@@ -1,6 +1,6 @@
 [component]
 name = "hyprland-titlebars"
-description = "> Forked from AaryanSinghChauhan09/SigmaOS-hyprland-titlebars (MIT). See `SIGMAOS_FORK.md`"
+description = "SigmaOS-hyprland-titlebars — Desktop component for SigmaOS."
 id = "sigmaos-hyprland-titlebars"
 kind = "component"
 license = "GPL-3.0-or-later"
