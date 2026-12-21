@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -hyprland-titlebars component
+- **Description:** Scaffold stub - Hyprland titlebar/border component (implementation pending)
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `hyprland-titlebars` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
