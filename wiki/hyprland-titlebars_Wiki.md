@@ -6,7 +6,7 @@ Scaffold stub - Hyprland titlebar/border component (implementation pending)
 
 SigmaOS-hyprland-titlebars is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-hyprland-titlebars`
 
 **Depends on:** (none)
 
