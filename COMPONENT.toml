@@ -1,5 +1,5 @@
 [component]
-name = "hyprland-titlebars"
+name = "SigmaOS-hyprland-titlebars"
 description = "Hyprland titlebar/border plugin for SigmaOS — C++ plugin with SSD1306/pass-element bar rendering, pointer tools, and verify harness"
 id = "sigmaos-hyprland-titlebars"
 kind = "component"
