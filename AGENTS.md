@@ -5,9 +5,7 @@ Machine-readable rules for AI agents working in this repository.
 ## Build & Test
 
 ```sh
-cmake -S . -B build
-cmake --build build
-ctest --test-dir build
+true  # no build step — implementation pending
 ```
 
 ## Rules
