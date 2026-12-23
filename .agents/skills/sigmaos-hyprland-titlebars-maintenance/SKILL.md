@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-hyprland-titlebars` code, tests, mani
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-hyprland-titlebars" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
