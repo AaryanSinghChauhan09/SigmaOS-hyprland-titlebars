@@ -1,6 +1,6 @@
 [component]
 name = "hyprland-titlebars"
-description = "Scaffold stub - Hyprland titlebar/border component (implementation pending)"
+description = "Hyprland titlebar/border plugin for SigmaOS — C++ plugin with SSD1306/pass-element bar rendering, pointer tools, and verify harness"
 id = "sigmaos-hyprland-titlebars"
 kind = "component"
 license = "GPL-3.0-or-later"
