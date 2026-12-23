@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Scaffold stub - Hyprland titlebar/border component (implementation pending)
+- **Description:** Hyprland titlebar/border plugin for SigmaOS — C++ plugin with SSD1306/pass-element bar rendering, pointer tools, and verify harness
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `hyprland-titlebars` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
