@@ -92,12 +92,12 @@ Wiki documentation is available in the SigmaOS Wiki Staging repository:
 
 Related SigmaOS **Desktop** repositories:
 
-- [SigmaOS-shell](https://github.com/AaryanSinghChauhan09/SigmaOS-shell) — SigmaOS desktop shell
-- [SigmaOS-shell-config](https://github.com/AaryanSinghChauhan09/SigmaOS-shell-config) — SigmaOS shell configuration
-- [SigmaOS-deskland](https://github.com/AaryanSinghChauhan09/SigmaOS-deskland) — SigmaOS Deskland desktop environment
-- [SigmaOS-sddm](https://github.com/AaryanSinghChauhan09/SigmaOS-sddm) — SigmaOS display manager theme & config
-- [SigmaOS-ui](https://github.com/AaryanSinghChauhan09/SigmaOS-ui) — SigmaOS UI toolkit
-- [SigmaOS-theme-registry](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry) — SigmaOS theme registry
-- [SigmaOS-theme-marketplace](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-marketplace) — SigmaOS theme marketplace
-- [SigmaOS-themes-loops](https://github.com/AaryanSinghChauhan09/SigmaOS-themes-loops) — SigmaOS animated theme loops
-- [SigmaOS-themes-intros](https://github.com/AaryanSinghChauhan09/SigmaOS-themes-intros) — SigmaOS boot & login theme intros
+- [SigmaOS-shell](https://github.com/AaryanSinghChauhan09/SigmaOS-shell) — Desktop shell — Quickshell/QML bar, dock, launcher, and notification center with Rust IPC bindings
+- [SigmaOS-shell-config](https://github.com/AaryanSinghChauhan09/SigmaOS-shell-config) — Shell configuration CLI
+- [SigmaOS-deskland](https://github.com/AaryanSinghChauhan09/SigmaOS-deskland) — Deskland — Web browser-based desktop environment clone
+- [SigmaOS-sddm](https://github.com/AaryanSinghChauhan09/SigmaOS-sddm) — SDDM display manager port — QtQuick greeter theming, auth daemon, and X11/Wayland session launch
+- [SigmaOS-ui](https://github.com/AaryanSinghChauhan09/SigmaOS-ui) — Cross-framework UI kit for SigmaOS apps — shared design tokens resolved live from the active theme
+- [SigmaOS-theme-registry](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry) — Theme registry & index
+- [SigmaOS-theme-marketplace](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-marketplace) — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks.
+- [SigmaOS-themes-loops](https://github.com/AaryanSinghChauhan09/SigmaOS-themes-loops) — Animated background loops for the built-in SigmaOS themes, shipped as the sigmaos-themes-loops package
+- [SigmaOS-themes-intros](https://github.com/AaryanSinghChauhan09/SigmaOS-themes-intros) — **This repository is archived.**
